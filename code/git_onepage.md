@@ -9,7 +9,7 @@ git config --global user.email "<user@example.com>"
 ### BREAD AND BUTTER
 ---
 STAGE ITEM(S) BY PATH 
-```shell
+```sh
 get add <path>
 ```
 
@@ -83,10 +83,10 @@ DELETE BRANCH
 ```sh
 git branch -d <branch_name>
 ```
+
 FORCE DELETE BRANCH
 ```sh
 git branch -D <branch_name>
-```  
+```
 ---
-
 [Official Git CheatSheet](https://git-scm.com/cheat-sheet)
