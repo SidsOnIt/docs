@@ -1,0 +1,3 @@
+```yaml
+services:  nginx:    image: jc21/nginx-proxy-manager:latest    restart: unless-stopped    ports:      - 80:80      - 443:443 # Assuming you have a valid SSL certificate for HTTPS      - 81:81    volumes:      - nginx-config:/etc/nginx # Mount dedicated configuration volume      - /etc/letsencrypt:/etc/letsencrypt # Optional: Persist Let's Encrypt certificates (if used)networks: {}volumes:  nginx-config: null
+```

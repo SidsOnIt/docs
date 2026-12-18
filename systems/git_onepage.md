@@ -5,7 +5,6 @@ git config --global user.name "<Firstname Lastname>"
 git config --global user.email "<user@example.com>"
 ```
 ---
-
 ### BREAD AND BUTTER
 ---
 STAGE ITEM(S) BY PATH 

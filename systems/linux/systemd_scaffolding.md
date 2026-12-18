@@ -3,7 +3,6 @@ For systemd sandboxing to work perfectly you need to respect linux expectations.
 /etc/<servicename>/[ .envs and config files ]
 /var/lib/<servicename>/[ application data ]
 
----
 
 STAGE A: Scafford file structure for systemd service
 
@@ -11,7 +10,6 @@ STAGE A: Scafford file structure for systemd service
 ```bash
     sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin <servicename>
 ```
-
 3.) Generate Configuration Directory and Set Permissions
 ```bash
     sudo mkdir -p /etc/<servicename>
